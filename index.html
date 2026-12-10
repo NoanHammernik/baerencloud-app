@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bärencloud – Support</title>
+<meta name="description" content="Bärencloud: native App für iPhone, iPad und Mac für den selbst gehosteten TeddyCloud-Server. Support und Hilfe.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.png">
+</head>
+<body>
+<main>
+<header>
+  <img src="icon.png" alt="">
+  <div>
+    <h1>Bärencloud</h1>
+    <div class="muted">Native App für TeddyCloud – iPhone, iPad und Mac</div>
+  </div>
+</header>
+
+<p>Bärencloud verbindet dein Gerät direkt mit deinem selbst gehosteten TeddyCloud-Server im Heimnetz:
+Hörfiguren durchstöbern, Inhalte anhören, eigene Hörspiele und Musik hochladen und Figuren zuweisen,
+Hörboxen einstellen und alles mit einer Suche finden. Ohne Hersteller-Cloud, ohne Konto beim App-Anbieter, ohne Tracking.</p>
+
+<div class="card">
+  <strong>Support &amp; Kontakt</strong><br>
+  Fragen, Probleme oder Wünsche? Eröffne ein Ticket:
+  <a href="https://github.com/NoanHammernik/baerencloud-app/issues">github.com/NoanHammernik/baerencloud-app/issues</a>
+</div>
+
+<h2>Voraussetzungen</h2>
+<ul>
+  <li>iPhone oder iPad mit iOS/iPadOS 26.1 oder neuer, oder ein Mac mit macOS 26.1 oder neuer</li>
+  <li>Ein eigener, laufender TeddyCloud-Server (Open Source), mit dem deine Hörbox bereits verbunden ist</li>
+  <li>Zugriff auf den Server im Heimnetz oder von unterwegs, z. B. per VPN</li>
+</ul>
+<p>Ohne Server kannst du alle Funktionen mit <strong>„Demo ansehen“</strong> auf dem Startbildschirm ausprobieren –
+mit Beispielfiguren, Beispielbibliothek und einer Beispielmelodie direkt in der App.</p>
+
+<h2>Einrichtung</h2>
+<ol>
+  <li>App öffnen und <strong>„Server verbinden“</strong> tippen.</li>
+  <li>Adresse deines TeddyCloud-Servers eintragen, z. B. <code>http://192.168.1.20</code> oder <code>http://teddycloud.local</code>.</li>
+  <li>Ist an deinem Server eine Anmeldung eingerichtet, Benutzername und Passwort eingeben.</li>
+  <li>Erlaube beim ersten Start den Zugriff auf das <strong>lokale Netzwerk</strong> – sonst kann die App deinen Server nicht erreichen.</li>
+</ol>
+
+<h2>Funktionen</h2>
+<ul>
+  <li><strong>Figuren:</strong> alle bekannten Figuren mit Bild, Titel, Serie, Kapiteln und Laufzeit, filterbar nach Inhalt, leer und Radio.</li>
+  <li><strong>Abspielen:</strong> Inhalte direkt auf dem Gerät anhören, mit Kapiteln, Vor- und Zurückspulen.</li>
+  <li><strong>Bibliothek:</strong> Ordner durchsuchen, Audiodateien hochladen und einer Figur zuweisen.</li>
+  <li><strong>Hörboxen:</strong> Status, zuletzt gespielte Figur, maximale Lautstärke, Leuchtring und Klopf-Steuerung.</li>
+  <li><strong>Einstellungen:</strong> Servereinstellungen, Statistik, mehrere Server und Hell-/Dunkelmodus.</li>
+</ul>
+
+<h2>Häufige Fragen</h2>
+<h3>Die Verbindung klappt nicht.</h3>
+<p>Öffne die Serveradresse im Browser des Geräts. Erscheint dort die TeddyCloud-Oberfläche, prüfe in den iOS-Einstellungen
+unter Datenschutz › Lokales Netzwerk, ob Bärencloud der Zugriff erlaubt ist. Von unterwegs muss der Server per VPN erreichbar sein.</p>
+<h3>Warum erlaubt die App unverschlüsseltes HTTP?</h3>
+<p>TeddyCloud läuft in den meisten Heimnetzen ohne HTTPS-Zertifikat. Bärencloud verbindet sich ausschließlich mit der Adresse,
+die du selbst einträgst, und mit keinem anderen Server.</p>
+<h3>Ein Inhalt lässt sich nicht abspielen.</h3>
+<p>Bärencloud spielt Inhalte, die auf deinem Server gespeichert sind. Ist eine Figur leer oder liegt ihr Inhalt nicht auf dem Server,
+gibt es nichts abzuspielen. Radio-Figuren werden über die hinterlegte Stream-Adresse abgespielt.</p>
+<h3>Wann übernimmt die Box meine Änderungen?</h3>
+<p>Einstellungen wie Lautstärke oder Leuchtring übernimmt die Hörbox, sobald sie sich das nächste Mal beim Server meldet –
+meist beim nächsten Auflegen einer Figur.</p>
+
+<nav>
+  <a href="datenschutz.html">Datenschutzerklärung</a>
+  <a href="https://github.com/NoanHammernik/baerencloud-app/issues">Support</a>
+</nav>
+<p class="muted" style="font-size:14px;margin-top:24px">Bärencloud ist ein unabhängiges Projekt und steht in keiner Verbindung
+zu den Entwicklern von TeddyCloud oder zum Hersteller der Hörboxen und Hörfiguren. Alle genannten Marken gehören ihren jeweiligen Inhabern.</p>
+</main>
+</body>
+</html>
